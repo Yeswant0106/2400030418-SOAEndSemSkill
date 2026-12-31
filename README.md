@@ -1,6 +1,6 @@
 # Spring Boot JWT starter
 
-[![JWT application](https://github.com/Yeswant0106/2400030418-SOAEndSemSkill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/2400030418-SOAEndSemSkill/actions/workflows/ci.yml)
+[![JWT application](https://github.com/Yeswant0106/springboot-jwt-starter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/springboot-jwt-starter/actions/workflows/ci.yml)
 
 A Spring Boot starter with JJWT and OpenAPI dependencies for a service-oriented architecture exercise.
 
